@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BlueArc Photo — Photo Agency</title>
+    <meta name="description" content="A boutique photo agency crafting editorial, sports and lifestyle stories." />
+    <meta name="theme-color" content="#00BAEB" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="BlueArc Photo — Photo Agency" />
+    <meta property="og:description" content="A boutique photo agency crafting editorial, sports and lifestyle stories." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="header">
+      <div class="container nav">
+        <a href="#hero" class="brand" aria-label="Home">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect x="2" y="2" width="60" height="60" rx="12" class="logo-bg" />
+            <path d="M18 44V20h8.8c5.6 0 9.2 3.4 9.2 8.2 0 4.9-3.6 8.3-9.2 8.3H26L37 44h-7.2l-7-7.4V44H18zm8-15.1h0.9c2.8 0 4.6-1.7 4.6-4 0-2.3-1.8-3.9-4.6-3.9H26v7.9z" class="logo-mark" />
+          </svg>
+          <span class="brand-text" id="brandName">Your Agency</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+          <span class="sr-only">Toggle navigation</span>
+          <div class="hamburger"></div>
+        </button>
+        <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+          <!-- filled by app.js -->
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="hero" class="section hero">
+        <div class="hero-media" id="heroMedia" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <h1 id="heroHeadline" class="display">Images that move people.</h1>
+          <p id="heroSubheadline" class="lead">We create bold, story‑first visuals for brands and athletes.</p>
+          <div class="cta">
+            <a id="heroPrimaryCta" href="#work" class="button button-primary">See Work</a>
+            <a id="heroSecondaryCta" href="#contact" class="button button-ghost">Book a Call</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Selected Work</h2>
+            <div class="filters" id="workFilters" role="tablist" aria-label="Work filters"></div>
+          </div>
+          <div class="grid work-grid" id="workGrid" aria-live="polite"></div>
+        </div>
+
+        <template id="workCardTemplate">
+          <article class="work-card">
+            <a class="work-link" target="_blank" rel="noopener">
+              <div class="media">
+                <img alt="" loading="lazy" />
+              </div>
+              <div class="work-meta">
+                <h3 class="work-title"></h3>
+                <span class="work-tag"></span>
+              </div>
+            </a>
+          </article>
+        </template>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Services</h2>
+          </div>
+          <div class="grid cards" id="servicesGrid"></div>
+        </div>
+      </section>
+
+      <section id="about" class="section alt">
+        <div class="container about">
+          <div class="about-media">
+            <img id="aboutPhoto" alt="Agency photo" loading="lazy" />
+          </div>
+          <div class="about-copy">
+            <h2>About</h2>
+            <p id="aboutBlurb"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="clients" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Clients</h2>
+          </div>
+          <div class="clients" id="clientsGrid"></div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <h2>Testimonials</h2>
+          </div>
+          <div class="carousel" id="testimonialsCarousel" aria-roledescription="carousel">
+            <button class="carousel-nav prev" id="testPrev" aria-label="Previous">‹</button>
+            <div class="carousel-track" id="testTrack"></div>
+            <button class="carousel-nav next" id="testNext" aria-label="Next">›</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="team" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Team</h2>
+          </div>
+          <div class="grid team" id="teamGrid"></div>
+        </div>
+      </section>
+
+      <section id="contact" class="section alt">
+        <div class="container contact">
+          <div class="contact-info">
+            <h2>Contact</h2>
+            <ul class="list" id="contactList"></ul>
+            <div class="social" id="socialLinks"></div>
+          </div>
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="button button-primary" type="submit">Send</button>
+              <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer">
+        <span>© <span id="year"></span> <span id="footerBrand">Your Agency</span>. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
