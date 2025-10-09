@@ -1,0 +1,78 @@
+{
+  "site": {
+    "name": "BlueArc Photo",
+    "colors": {
+      "primary": "#00BAEB",
+      "background": "#000000",
+      "text": "#E6F5F5",
+      "surface": "#0b0d0f"
+    },
+    "meta": {
+      "title": "BlueArc Photo — Editorial, Sports & Lifestyle Photography",
+      "description": "A boutique photo agency crafting editorial, sports and lifestyle stories."
+    },
+    "nav": [
+      { "label": "Work", "target": "#work" },
+      { "label": "Services", "target": "#services" },
+      { "label": "About", "target": "#about" },
+      { "label": "Clients", "target": "#clients" },
+      { "label": "Contact", "target": "#contact" }
+    ]
+  },
+  "hero": {
+    "headline": "Images that move people.",
+    "subheadline": "We create bold, story‑first visuals for brands and athletes.",
+    "primaryCta": { "label": "See Work", "target": "#work" },
+    "secondaryCta": { "label": "Book a Call", "target": "mailto:hello@bluearc.photo" },
+    "backgroundImage": ""
+  },
+  "portfolio": {
+    "categories": ["All", "Editorial", "Sports", "Lifestyle", "Portraits"],
+    "items": [
+      { "title": "Desert Sprint", "category": "Sports", "image": "https://images.unsplash.com/photo-1549660942-bbb3b8b60e2d?auto=format&fit=crop&w=1600&q=60", "url": "#" },
+      { "title": "City Shadows", "category": "Editorial", "image": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?auto=format&fit=crop&w=1600&q=60", "url": "#" },
+      { "title": "Golden Hour", "category": "Lifestyle", "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=60", "url": "#" },
+      { "title": "Game Face", "category": "Portraits", "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1600&q=60", "url": "#" },
+      { "title": "Court Vision", "category": "Sports", "image": "https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1600&q=60", "url": "#" },
+      { "title": "Coastal Run", "category": "Lifestyle", "image": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1600&q=60", "url": "#" }
+    ]
+  },
+  "services": [
+    { "title": "Editorial & Features", "description": "Long-form visual storytelling for print and digital." },
+    { "title": "Commercial Campaigns", "description": "Full-service production for brand shoots." },
+    { "title": "Athlete & Team Coverage", "description": "On-site coverage, media days, and season packages." }
+  ],
+  "clients": [
+    { "name": "Adidas" },
+    { "name": "Red Bull" },
+    { "name": "ESPN" },
+    { "name": "Nike" },
+    { "name": "Strava" },
+    { "name": "Gatorade" }
+  ],
+  "testimonials": [
+    { "quote": "They delivered under impossible timelines.", "author": "Creative Director, Red Bull" },
+    { "quote": "Sharp eye and seamless process.", "author": "Brand Lead, Adidas" }
+  ],
+  "about": {
+    "blurb": "We are a photo agency specializing in narrative-driven imagery across sport, editorial and lifestyle.",
+    "photo": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=1600&q=60"
+  },
+  "team": [
+    { "name": "Alex Rivera", "role": "Founder / Photographer", "photo": "https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=1200&q=60" },
+    { "name": "Maya Chen", "role": "Producer", "photo": "https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=1200&q=60" },
+    { "name": "Sam Patel", "role": "Post-Production Lead", "photo": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=1200&q=60" },
+    { "name": "Jordan Lee", "role": "Assistant", "photo": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=60" }
+  ],
+  "contact": {
+    "email": "hello@bluearc.photo",
+    "phone": "+1 (555) 123-4567",
+    "location": "Los Angeles, CA",
+    "form": { "type": "mailto", "endpoint": "hello@bluearc.photo" },
+    "social": [
+      { "label": "Instagram", "url": "https://instagram.com/youragency" },
+      { "label": "X", "url": "https://x.com/youragency" },
+      { "label": "LinkedIn", "url": "https://linkedin.com/company/youragency" }
+    ]
+  }
+}
